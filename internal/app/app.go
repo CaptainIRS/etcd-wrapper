@@ -59,6 +59,7 @@ func (a *Application) Setup() error {
 	if err != nil {
 		return err
 	}
+	cfg.PeerTLSInfo.SkipClientSANVerify = true
 	a.cfg = cfg
 
 	syscall.Umask(0077)
